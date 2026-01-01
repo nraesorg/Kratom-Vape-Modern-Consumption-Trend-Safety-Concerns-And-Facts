@@ -19,12 +19,12 @@ The world of botanical supplements has witnessed a dramatic shift in recent year
 
 The vaping process typically uses concentrated kratom extracts rather than raw leaf powder. These extracts undergo processing to create a form suitable for vaporization, often involving:
 
+[AKA Approved Vendor – Shop with Confidence at Jack Botanicals](https://jackbotanicals.com/shop/)
+
 - **Extraction processes** that concentrate active alkaloids
 - **Solvent-based methods** to create vape-compatible liquids
 - **Quality control measures** for consistency and purity
 - **Flavoring additives** to improve taste and user experience
-
-- [AKA Approved Vendor – Shop with Confidence at Jack Botanicals](https://jackbotanicals.com/shop/)
 
 ### Types of Kratom Vape Products
 
